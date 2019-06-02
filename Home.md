@@ -17,3 +17,7 @@ Welcome to the waisn-tech-tools wiki!
 For Auth0, I created a **Regular Application** and also created a database for the source of users of this application. Databases, in Auth0 terminology, are sources of users. For the application, I enabled only the waisn tech tools DB. I also set this DB up so that sign ups are not enabled.
 
 Users can be created for a DB by going to the Users tab and clicking **Create User**.
+
+## Multiple settings files
+
+* https://stackoverflow.com/questions/10664244/django-how-to-manage-development-and-production-settings/10664412
