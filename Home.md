@@ -25,3 +25,7 @@ Users can be created for a DB by going to the Users tab and clicking **Create Us
 ## Python Decorators Primer
 
 * https://realpython.com/primer-on-python-decorators/
+
+## Testing
+
+* https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django/Testing
